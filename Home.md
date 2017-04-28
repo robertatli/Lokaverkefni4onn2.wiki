@@ -7,5 +7,5 @@ Komið með register sem virkar,  login sem er stutt frá því að virka, er a�
 ## 25.04.2017 - Upload
 Byrjað að bæta við upload fyrir myndir.
 
-## 25.04.2017 - Kláraði Upload
+## 28.04.2017 - Kláraði Upload
 Upload er komið en virkar ekki.
