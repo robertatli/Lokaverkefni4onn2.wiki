@@ -10,5 +10,5 @@ Byrjað að bæta við upload fyrir myndir.
 ## 28.04.2017 - Kláraði Upload
 Upload er komið en virkar ekki.
 
-## 02.05.2017 - Kláraði Upload
+## 02.05.2017 - Lagaði Upload
 Upload er lagað, Einföld breyting á destination lagaði vandamálið.
