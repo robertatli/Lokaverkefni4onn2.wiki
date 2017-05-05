@@ -1,1 +1,1 @@
-Núverandi version af síðunni - http://46.101.33.72/Lokaverkefni/lokaverkefni/
+Núverandi version af síðunni - http://46.101.33.72
